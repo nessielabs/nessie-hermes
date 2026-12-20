@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.36 - 2026-12-20
+
+- Skill: update the bundled Nessie guidance.
+
 ## 0.1.35 - 2026-12-03
 
 - Setup: create the agent API key under Settings, then Security in the Nessie app (Settings, then API Keys on older app versions).
