@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.37 - 2026-12-21
+
+- Skill: update the bundled Nessie guidance.
+
 ## 0.1.36 - 2026-12-20
 
 - Skill: run a Nessie skill by name without installing it. The agent finds it with `nessie_skill_ls`, loads its validated files with `nessie_skill_installable`, and reports any tool the skill needs that is missing.
