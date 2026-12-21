@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.38 - 2026-12-21
+
+- Skill: update the bundled Nessie guidance.
+
 ## 0.1.37 - 2026-12-21
 
 - Skill: start questions about one person, company, or project from its wiki page when the user's account has a wiki, then follow the page's cited sources for exact or recent details.
