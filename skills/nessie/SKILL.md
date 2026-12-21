@@ -1,7 +1,7 @@
 ---
 name: nessie
 description: Search and read the user's Nessie context library, and run or sync their Nessie skills, from Hermes through hosted MCP. Use when they ask about prior work, decisions, notes, AI conversations, or saved context, or ask to run, install, or sync a Nessie skill or bundle.
-version: 0.1.37
+version: 0.1.38
 license: MIT-0
 metadata:
   homepage: https://github.com/nessielabs/nessie-hermes
@@ -1593,6 +1593,7 @@ appears when their account has it.
   the page Fields every page has; `nessie_wiki_enums` lists Enum case IDs.
 - `nessie_wiki_set` sets or clears one Field's value; `nessie_wiki_history`
   lists a Field's past values (or a page's `title` or `body`);
+  `nessie_wiki_history_delete` erases one entry from a Field's history;
   `nessie_wiki_results` lists a query Field's current matches;
   `nessie_wiki_backlinks` lists the pages that link to a page; and
   `nessie_wiki_rebuild` has the wiki agent rebuild named pages.
@@ -1626,6 +1627,12 @@ Rules:
   `nessie_ls` on the `threadNodeId` with `since` and `until` set to those times.
 - **Ask first** before deleting a page or changing its Type: values of Fields
   the new Type lacks stay only in history.
+- **Erase history only when asked.** `nessie_wiki_history_delete` erases one
+  entry from a Field's history for good. Erasing the newest entry makes the
+  previous one current again, or leaves the Field empty, so to correct a value
+  use `nessie_wiki_set` instead. Show the user the exact entry (its value, who
+  wrote it and when) and erase it only after they confirm. Title and body
+  history cannot be erased.
 - **Types are set up in the Mac app or the Mac CLI.** Creating or changing
   Types, Fields, Enums, candidate rules, and templates is not available here;
   tell the user where to do it.
