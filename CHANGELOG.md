@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.39 - 2026-12-23
+
+- Skill: when a nessie_grep hit on an AI message includes sessionId, use it with nessie_cat to read the surrounding conversation. The hit ID still identifies the matching message.
+
 ## 0.1.38 - 2026-12-21
 
 - Skill: document `nessie_wiki_history_delete`, which permanently erases one past value of a wiki Field. The agent erases only when asked, shows the exact entry first, and corrects a wrong value with `nessie_wiki_set` instead.
